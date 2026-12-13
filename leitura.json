@@ -1,0 +1,101 @@
+{
+ "versao": "1.3-py.1",
+ "gerado_em": "2026-12-13T18:01:36Z",
+ "ativos": [
+  {
+   "id": "eurbrl",
+   "nome": "EUR/BRL",
+   "data_candle": "2026-12-11",
+   "estado": "Pausa dentro de alta",
+   "texto": "O prazo maior aponta para cima; o dia está sem força.",
+   "tom": "alta",
+   "direcao": 1,
+   "prazos": {
+    "mes": "sem direção",
+    "semana": "alta",
+    "dia": "sem direção"
+   },
+   "nivel_anula": 6.0987,
+   "tipo_nivel": "anula",
+   "oscilacao_pct": 1.71,
+   "estado_desde": "2026-12-11",
+   "situacao_dado": "ok"
+  },
+  {
+   "id": "usdbrl",
+   "nome": "USD/BRL",
+   "data_candle": "2026-12-11",
+   "estado": "Alta alinhada",
+   "texto": "O prazo maior e o dia apontam para cima.",
+   "tom": "alta",
+   "direcao": 1,
+   "prazos": {
+    "mes": "alta",
+    "semana": "alta",
+    "dia": "alta"
+   },
+   "nivel_anula": 5.5178,
+   "tipo_nivel": "anula",
+   "oscilacao_pct": 1.75,
+   "estado_desde": "2026-12-11",
+   "situacao_dado": "ok"
+  },
+  {
+   "id": "eurusd",
+   "nome": "EUR/USD",
+   "data_candle": "2026-12-11",
+   "estado": "Baixa alinhada",
+   "texto": "O prazo maior e o dia apontam para baixo.",
+   "tom": "baixa",
+   "direcao": -1,
+   "prazos": {
+    "mes": "baixa",
+    "semana": "baixa",
+    "dia": "baixa"
+   },
+   "nivel_anula": 1.1071,
+   "tipo_nivel": "anula",
+   "oscilacao_pct": 0.68,
+   "estado_desde": "2026-11-11",
+   "situacao_dado": "ok"
+  },
+  {
+   "id": "dxy",
+   "nome": "DXY",
+   "data_candle": "2026-12-11",
+   "estado": "Alta alinhada",
+   "texto": "O prazo maior e o dia apontam para cima.",
+   "tom": "alta",
+   "direcao": 1,
+   "prazos": {
+    "mes": "alta",
+    "semana": "alta",
+    "dia": "alta"
+   },
+   "nivel_anula": 103.15,
+   "tipo_nivel": "anula",
+   "oscilacao_pct": 0.57,
+   "estado_desde": "2026-11-10",
+   "situacao_dado": "ok"
+  },
+  {
+   "id": "btcusd",
+   "nome": "Bitcoin/USD",
+   "data_candle": "2026-12-12",
+   "estado": "Baixa alinhada",
+   "texto": "O prazo maior e o dia apontam para baixo.",
+   "tom": "baixa",
+   "direcao": -1,
+   "prazos": {
+    "mes": "sem direção",
+    "semana": "baixa",
+    "dia": "baixa"
+   },
+   "nivel_anula": 61828.0,
+   "tipo_nivel": "anula",
+   "oscilacao_pct": 7.16,
+   "estado_desde": "2026-12-02",
+   "situacao_dado": "ok"
+  }
+ ]
+}
