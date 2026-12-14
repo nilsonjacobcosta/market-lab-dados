@@ -1,6 +1,6 @@
 {
  "versao": "1.3-py.1",
- "gerado_em": "2026-12-13T18:21:27Z",
+ "gerado_em": "2026-12-14T06:01:11Z",
  "ativos": [
   {
    "id": "eurbrl",
@@ -15,7 +15,7 @@
     "semana": "alta",
     "dia": "sem direção"
    },
-   "nivel_anula": 6.1024,
+   "nivel_anula": 6.1026,
    "tipo_nivel": "anula",
    "oscilacao_pct": 1.42,
    "estado_desde": "2026-12-11",
