@@ -1,11 +1,11 @@
 {
  "versao": "1.3-py.1",
- "gerado_em": "2026-12-15T19:51:08Z",
+ "gerado_em": "2026-12-16T11:55:30Z",
  "ativos": [
   {
    "id": "eurbrl",
    "nome": "EUR/BRL",
-   "data_candle": "2026-12-14",
+   "data_candle": "2026-12-15",
    "estado": "Pausa dentro de alta",
    "texto": "O prazo maior aponta para cima; o dia está sem força.",
    "tom": "alta",
@@ -15,9 +15,9 @@
     "semana": "alta",
     "dia": "sem direção"
    },
-   "nivel_anula": 6.106,
+   "nivel_anula": 6.1106,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 1.37,
+   "oscilacao_pct": 1.33,
    "estado_desde": "2026-12-11",
    "situacao_dado": "ok",
    "estado_anterior": "Mercado sem direção"
@@ -25,7 +25,7 @@
   {
    "id": "usdbrl",
    "nome": "USD/BRL",
-   "data_candle": "2026-12-14",
+   "data_candle": "2026-12-15",
    "estado": "Alta alinhada",
    "texto": "O prazo maior e o dia apontam para cima.",
    "tom": "alta",
@@ -35,9 +35,9 @@
     "semana": "alta",
     "dia": "alta"
    },
-   "nivel_anula": 5.5362,
+   "nivel_anula": 5.5457,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 1.37,
+   "oscilacao_pct": 1.33,
    "estado_desde": "2026-12-10",
    "situacao_dado": "ok",
    "estado_anterior": "Pausa dentro de alta"
@@ -45,7 +45,7 @@
   {
    "id": "eurusd",
    "nome": "EUR/USD",
-   "data_candle": "2026-12-14",
+   "data_candle": "2026-12-15",
    "estado": "Baixa alinhada",
    "texto": "O prazo maior e o dia apontam para baixo.",
    "tom": "baixa",
@@ -55,9 +55,9 @@
     "semana": "baixa",
     "dia": "baixa"
    },
-   "nivel_anula": 1.1047,
+   "nivel_anula": 1.1036,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 0.59,
+   "oscilacao_pct": 0.57,
    "estado_desde": "2026-11-10",
    "situacao_dado": "ok",
    "estado_anterior": "Pausa dentro de baixa"
@@ -85,7 +85,7 @@
   {
    "id": "btcusd",
    "nome": "Bitcoin/USD",
-   "data_candle": "2026-12-14",
+   "data_candle": "2026-12-15",
    "estado": "Baixa alinhada",
    "texto": "O prazo maior e o dia apontam para baixo.",
    "tom": "baixa",
@@ -95,9 +95,9 @@
     "semana": "baixa",
     "dia": "baixa"
    },
-   "nivel_anula": 60659.0,
+   "nivel_anula": 60015.0,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 7.07,
+   "oscilacao_pct": 7.17,
    "estado_desde": "2026-12-02",
    "situacao_dado": "ok",
    "estado_anterior": "Pausa dentro de baixa"
