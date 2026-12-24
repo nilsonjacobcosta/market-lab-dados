@@ -1,11 +1,11 @@
 {
  "versao": "1.3-py.1",
- "gerado_em": "2026-12-23T06:30:55Z",
+ "gerado_em": "2026-12-24T06:41:45Z",
  "ativos": [
   {
    "id": "eurbrl",
    "nome": "EUR/BRL",
-   "data_candle": "2026-12-22",
+   "data_candle": "2026-12-23",
    "estado": "Alta em teste",
    "texto": "O prazo maior ainda aponta para cima, mas o último dia terminou abaixo do primeiro nível acompanhado.",
    "tom": "atencao",
@@ -15,9 +15,9 @@
     "semana": "alta",
     "dia": "sem direção"
    },
-   "nivel_anula": 6.0182,
+   "nivel_anula": 6.0184,
    "tipo_nivel": "referencia",
-   "oscilacao_pct": 1.26,
+   "oscilacao_pct": 1.21,
    "estado_desde": "2026-12-17",
    "situacao_dado": "ok",
    "estado_anterior": "Pausa dentro de alta"
@@ -25,7 +25,7 @@
   {
    "id": "usdbrl",
    "nome": "USD/BRL",
-   "data_candle": "2026-12-22",
+   "data_candle": "2026-12-23",
    "estado": "Pausa dentro de alta",
    "texto": "O prazo maior aponta para cima; o dia está sem força.",
    "tom": "alta",
@@ -35,9 +35,9 @@
     "semana": "alta",
     "dia": "sem direção"
    },
-   "nivel_anula": 5.5691,
+   "nivel_anula": 5.5726,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 1.24,
+   "oscilacao_pct": 1.19,
    "estado_desde": "2026-12-17",
    "situacao_dado": "ok",
    "estado_anterior": "Alta alinhada"
@@ -45,7 +45,7 @@
   {
    "id": "eurusd",
    "nome": "EUR/USD",
-   "data_candle": "2026-12-22",
+   "data_candle": "2026-12-23",
    "estado": "Baixa alinhada",
    "texto": "O prazo maior e o dia apontam para baixo.",
    "tom": "baixa",
@@ -55,9 +55,9 @@
     "semana": "baixa",
     "dia": "baixa"
    },
-   "nivel_anula": 1.0975,
+   "nivel_anula": 1.0963,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 0.58,
+   "oscilacao_pct": 0.57,
    "estado_desde": "2026-11-10",
    "situacao_dado": "ok",
    "estado_anterior": "Pausa dentro de baixa"
@@ -65,7 +65,7 @@
   {
    "id": "dxy",
    "nome": "DXY",
-   "data_candle": "2026-12-21",
+   "data_candle": "2026-12-23",
    "estado": "Alta alinhada",
    "texto": "O prazo maior e o dia apontam para cima.",
    "tom": "alta",
@@ -75,9 +75,9 @@
     "semana": "alta",
     "dia": "alta"
    },
-   "nivel_anula": 103.78,
+   "nivel_anula": 103.97,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 0.56,
+   "oscilacao_pct": 0.54,
    "estado_desde": "2026-11-10",
    "situacao_dado": "ok",
    "estado_anterior": "Pausa dentro de alta"
@@ -85,7 +85,7 @@
   {
    "id": "btcusd",
    "nome": "Bitcoin/USD",
-   "data_candle": "2026-12-21",
+   "data_candle": "2026-12-22",
    "estado": "Baixa alinhada",
    "texto": "O prazo maior e o dia apontam para baixo.",
    "tom": "baixa",
@@ -95,9 +95,9 @@
     "semana": "baixa",
     "dia": "baixa"
    },
-   "nivel_anula": 56922.0,
+   "nivel_anula": 56571.0,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 6.21,
+   "oscilacao_pct": 6.13,
    "estado_desde": "2026-12-02",
    "situacao_dado": "ok",
    "estado_anterior": "Pausa dentro de baixa"
