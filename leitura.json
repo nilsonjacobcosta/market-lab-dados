@@ -1,6 +1,6 @@
 {
  "versao": "1.3-py.1",
- "gerado_em": "2026-12-26T06:37:40Z",
+ "gerado_em": "2026-12-27T06:31:05Z",
  "ativos": [
   {
    "id": "eurbrl",
@@ -35,7 +35,7 @@
     "semana": "alta",
     "dia": "sem direção"
    },
-   "nivel_anula": 5.5757,
+   "nivel_anula": 5.5755,
    "tipo_nivel": "anula",
    "oscilacao_pct": 1.12,
    "estado_desde": "2026-12-17",
@@ -85,22 +85,22 @@
   {
    "id": "btcusd",
    "nome": "Bitcoin/USD",
-   "data_candle": "2026-12-24",
-   "estado": "Baixa alinhada",
-   "texto": "O prazo maior e o dia apontam para baixo.",
+   "data_candle": "2026-12-25",
+   "estado": "Pausa dentro de baixa",
+   "texto": "O prazo maior aponta para baixo; o dia está sem força.",
    "tom": "baixa",
    "direcao": -1,
    "prazos": {
     "mes": "sem direção",
     "semana": "baixa",
-    "dia": "baixa"
+    "dia": "sem direção"
    },
-   "nivel_anula": 55921.0,
+   "nivel_anula": 55683.0,
    "tipo_nivel": "anula",
-   "oscilacao_pct": 5.86,
-   "estado_desde": "2026-12-02",
+   "oscilacao_pct": 5.6,
+   "estado_desde": "2026-12-25",
    "situacao_dado": "ok",
-   "estado_anterior": "Pausa dentro de baixa"
+   "estado_anterior": "Baixa alinhada"
   }
  ]
 }
